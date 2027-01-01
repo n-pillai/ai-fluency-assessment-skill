@@ -1,6 +1,6 @@
 ---
 name: ai-fluency-assessment
-description: Run /assess-fluency to score AI fluency against Anthropic's 4D Framework (Delegation, Description, Discernment, Diligence) and Yegge's 8-Stage Developer-Agent Evolution Model. Generates dated reports, tracks progress across quarterly assessments, and produces .docx output. Use when asked to assess AI fluency, run a fluency check, compare to a past assessment, generate an AI skills report, or check Yegge stage.
+description: Run /ai-fluency-assessment to score AI fluency against Anthropic's 4D Framework (Delegation, Description, Discernment, Diligence) and Yegge's 8-Stage Developer-Agent Evolution Model. Generates dated reports, tracks progress across quarterly assessments, and produces .docx output. Use when asked to assess AI fluency, run a fluency check, compare to a past assessment, generate an AI skills report, or check Yegge stage.
 ---
 
 # AI Fluency Assessment Skill
@@ -10,7 +10,7 @@ Quarterly assessment of AI fluency across two frameworks: Anthropic's 4D AI Flue
 ## When to Use
 
 This skill triggers when the user:
-- Runs `/assess-fluency`
+- Runs `/ai-fluency-assessment`
 - Asks to run, update, or compare an AI fluency assessment
 - Wants to track AI skill progression over time
 - Asks "where am I on the Yegge scale?" or "how has my AI fluency changed?"
@@ -20,9 +20,9 @@ This skill triggers when the user:
 
 | Command | What it does |
 |---|---|
-| `/assess-fluency` | Full assessment: gather data, score frameworks, diff against last, generate report |
-| `/assess-fluency --quick` | Output the data-gathering prompts only, no report generation |
-| `/assess-fluency --compare` | Load and diff the two most recent assessments without scoring new data |
+| `/ai-fluency-assessment` | Full assessment: gather data, score frameworks, diff against last, generate report |
+| `/ai-fluency-assessment --quick` | Output the data-gathering prompts only, no report generation |
+| `/ai-fluency-assessment --compare` | Load and diff the two most recent assessments without scoring new data |
 
 ---
 
