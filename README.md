@@ -36,9 +36,9 @@ assessment").
 
 | Command | What it does |
 |---|---|
-| `/assess-fluency` | Full assessment: gather data, score frameworks, diff against last, generate report |
-| `/assess-fluency --quick` | Output data-gathering prompts only — no scoring or report |
-| `/assess-fluency --compare` | Diff the two most recent assessments without new data |
+| `/ai-fluency-assessment` | Full assessment: gather data, score frameworks, diff against last, generate report |
+| `/ai-fluency-assessment --quick` | Output data-gathering prompts only — no scoring or report |
+| `/ai-fluency-assessment --compare` | Diff the two most recent assessments without new data |
 
 ## What the Assessment Covers
 
@@ -54,7 +54,7 @@ Then scores each 4D competency (Developing → Practitioner → Advanced → Exp
 
 ```
 ai-fluency-assessment/
-├── SKILL.md                        # Main skill definition (copy to ~/.claude/commands/)
+├── SKILL.md                        # Main skill definition
 ├── REFERENCE.md                    # Framework definitions, rubrics, stage descriptions
 ├── README.md                       # This file
 ├── assessments/                    # Your assessment history (gitignored — stays local)
